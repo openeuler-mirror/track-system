@@ -194,7 +194,7 @@ track-sys/
 │   ├── entities/         # 数据实体 (SeaORM Model)
 │   ├── utils/            # 工具函数
 │   ├── analyzer/         # 变更分析器
-│   ├── backport_advisor/ # 回合建议
+│   ├── backport_advisor/ # 回溯建议
 │   ├── snapshot/         # 快照管理
 │   ├── component/        # 组件管理
 │   ├── importer/         # 数据导入
@@ -270,5 +270,3 @@ cargo test --test unit collectors_test
 
 - Yong Qin <qiny15@chinatelecom.cn>
 - Si Wang <wangs88@chinatelecom.cn>
-
-
